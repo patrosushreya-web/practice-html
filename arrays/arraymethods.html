@@ -1,0 +1,59 @@
+!DOCTYPE html>
+<html>
+    <head>
+        <title>arrays part</title>
+    </head>
+    <body>
+        <p>array is a variable which stores multiple value in a list</p>
+        <p>array is a data structure which stores multiple values in a single variable</p>
+        <p>array is a collection of items stored at contiguous memory locations</p>
+        <script>
+            let fruits =["apple","banana","grapes"];
+            console.log(fruits[0]);
+            console.log(fruits[1]);
+            console.log(fruits[2]);
+            // Array methods
+            // 1. push() 
+            fruits.push("mango");
+            console.log(fruits); // ["apple", "banana", "grapes", "mango"]
+            // 2. pop() 
+            fruits.pop();
+            console.log(fruits); // ["apple", "banana", "grapes"]
+            // 3. shift() 
+            fruits.shift();
+            console.log(fruits); // ["banana", "grapes"]
+            // 4. unshift() 
+            fruits.unshift("orange");
+            console.log(fruits); // ["orange", "banana", "grapes"]
+            // 5.  length
+            console.log(fruits.length); // 3
+            // 6. forEach() 
+            fruits.forEach(function(fruit) {
+                console.log(fruit);
+            });
+            console.log("grapes");
+            
+
+            let number=[1,2,3,4,5]
+            console.log(number[0]);
+            console.log(number[1]);
+            console.log(number[2]);
+            console.log(number[3]);
+            console.log(number[4]);
+            number[3]=26;
+            console.log(number[3]);
+
+
+            number.forEach(function(number){
+                if(number % 2 === 0){
+                    console.log(number + " is even");
+                } else {
+                    console.log(number + " is odd");
+                }
+            });
+
+    
+
+            </script>
+            </body>
+            </html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>accessing object properties</title>
+    </head>
+    <body>
+        <p>Objects are collections of key-value pairs.</p>
+        <p>You can access object properties using dot notation or bracket notation.</p>
+        <script>
+            let person = {
+                name: "John",
+                age: 30,
+                city: "New York"
+            };
+
+            // Accessing properties using dot notation
+            console.log(person.name); // John
+            console.log(person.age);  // 30
+
+            // Accessing properties using bracket notation
+            console.log(person["city"]); // New York
+
+            // Adding a new property
+            person.country = "USA";
+            console.log(person.country); // USA
+
+            // Modifying an existing property
+            person.age = 31;
+            console.log(person.age); // 31
+
+            // Deleting a property
+            delete person.city;
+            console.log(person.city); // undefined
+        </script>
+    </body>
+</html>
